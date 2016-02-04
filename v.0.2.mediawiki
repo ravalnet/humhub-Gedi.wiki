@@ -26,3 +26,9 @@
 |-
 |config || CFG001 || Afegir parser de JSON || 04/02/2016
 |}
+=== Terceres parts ==
+{|
+!Mòdul !! Codi !! Descripció !! Data
+|-
+|mail || MSS001 || Afegeix enviament via GCM || 14/01/2016
+|}
