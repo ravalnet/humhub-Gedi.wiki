@@ -1,0 +1,24 @@
+== Overview ==
+* '''Core''' v.0.20.1
+* '''Mòduls Pròpis'''
+** GCM: v.0.1
+** RSS: v.0.1
+* '''Mòduls de terceres parts'''
+** Mail: 0.7.6
+* '''Temes'''
+** Gedi: 
+== Pedaços ==
+=== Core ===
+{|
+!Mòdul !! Codi !! Descripció !! Data
+|-
+|space || SPC001 || Amagar informació no necessària || 27/01/2016
+|-
+|directory || DIR001 || Amagar informació no necessària || 27/01/2016
+|-
+|content || CNT001 || Afegeix enviament via GCM || 14/01/2016
+|-
+|JS || JS001 || Canvia la icona de l'adjunt a l'editor || 03/02/2016
+|-
+|config || CFG001 || Afegir parser de JSON || 04/02/2016
+|}
