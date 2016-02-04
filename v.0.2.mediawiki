@@ -6,7 +6,11 @@
 * '''Mòduls de terceres parts'''
 ** Mail: 0.7.6
 * '''Temes'''
-** Gedi: 
+** Gedi
+== Configuració ==
+* Fitxers de configuració dins de protected/config
+** dynamic.php - Generat per l'script d'instal·lació conté les dades d'accés a la base de dades
+** common.php - S'hi configuren les URL boniques
 == Pedaços ==
 === Core ===
 {|
