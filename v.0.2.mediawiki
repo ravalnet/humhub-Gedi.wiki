@@ -26,9 +26,13 @@
 |-
 |config || CFG001 || Afegir parser de JSON || 04/02/2016
 |}
-=== Terceres parts ==
+=== Terceres parts ===
 {|
 !Mòdul !! Codi !! Descripció !! Data
 |-
 |mail || MSS001 || Afegeix enviament via GCM || 14/01/2016
 |}
+=== Traduccions ===
+* S'han substituit els següents termes en els fitxers de traducció
+** espai/Espai/espais/Espais -> equip/Equip/equips/Equips
+** grup/Grup/grups/Grups -> rol/Rol/rols/Rols
