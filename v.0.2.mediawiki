@@ -25,6 +25,8 @@
 |JS || JS001 || Canvia la icona de l'adjunt a l'editor || 03/02/2016
 |-
 |config || CFG001 || Afegir parser de JSON || 04/02/2016
+|-
+|admin || ADM001 || Desabilita temporalment les alrtes de versions se soluciona en la v.1.1 || 05/02/2016
 |}
 === Terceres parts ===
 {|
