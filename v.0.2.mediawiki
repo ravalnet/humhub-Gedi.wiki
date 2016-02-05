@@ -32,7 +32,7 @@
 |-
 |mail || MSS001 || Afegeix enviament via GCM || 14/01/2016
 |}
-=== Traduccions ===
+== Traduccions ==
 * S'han substituit els següents termes en els fitxers de traducció
 ** espai/Espai/espais/Espais -> equip/Equip/equips/Equips
 ** grup/Grup/grups/Grups -> rol/Rol/rols/Rols
