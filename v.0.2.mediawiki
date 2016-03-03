@@ -27,8 +27,6 @@
 |config || CFG001 || Afegir parser de JSON || 04/02/2016
 |-
 |admin || ADM001 || Deshabilita temporalment les alrtes de versions se soluciona en la v.1.1 || 05/02/2016
-|-
-|like || LK001 || Deshabilita les alertes per like || 03/03/2016
 |}
 === Terceres parts ===
 {|
