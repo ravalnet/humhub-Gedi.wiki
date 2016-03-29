@@ -22,7 +22,7 @@
 |-
 |content || CNT001 || Afegeix enviament via GCM || 14/01/2016
 |-
-|content || CNT002 || Afegeix editor markup al mur || 11/03/2016
+|content || CNT002 || Afegeix editor markup al mur (DISABLED)|| 11/03/2016
 |-
 |JS || JS001 || Canvia la icona de l'adjunt a l'editor || 03/02/2016
 |-
