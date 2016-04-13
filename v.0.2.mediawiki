@@ -37,6 +37,8 @@
 !Mòdul !! Codi !! Descripció !! Data
 |-
 |mail || MSS001 || Afegeix enviament via GCM || 14/01/2016
+|-
+|calendar || CAL001 || Amagar informació no necessària || 13/04/2016
 |}
 == Traduccions ==
 * S'han substituit els següents termes en els fitxers de traducció
