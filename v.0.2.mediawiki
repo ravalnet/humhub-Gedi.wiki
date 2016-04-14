@@ -39,6 +39,8 @@
 |mail || MSS001 || Afegeix enviament via GCM || 14/01/2016
 |-
 |calendar || CAL001 || Amagar informació no necessària || 13/04/2016
+|-
+|calendar || CAL002 || Adapta el codi a la nostra estructura de dates. Solucionat en properes versions https://github.com/humhub/humhub-modules-calendar/commit/e6e6cd4c5835b215d6470aa0b5cb7114cc3b0969 || 14/04/2016
 |}
 == Traduccions ==
 * S'han substituit els següents termes en els fitxers de traducció
